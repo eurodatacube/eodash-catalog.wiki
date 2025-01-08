@@ -1,3 +1,7 @@
+### ! Warning ! Deprecated Wiki:
+
+A dedicated python package has been developed and the wiki will be continued to be maintained there, please go to https://github.com/eodash/eodash_catalog/wiki/ to make sure you have the latest information available.
+
 This wiki is intended to document the possible configuration options for the STAC catalog generator.
 The configuration options are in the process of being formalized, changes can be expected.
 
