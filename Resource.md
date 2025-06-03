@@ -62,7 +62,7 @@ This endpoint is intended to allow manually defining locations and times for pub
 # VEDA
 |Element|Type|Description|
 |---|---|---|
-|EndPoint|string| Url to endpoint, usually `https://staging-stac.delta-backend.com/`|
+|EndPoint|string| Url to endpoint, usually `https://openveda.cloud/api/stac`|
 |Name|string| `VEDA`|
 |Type|string| Can either be `tiles` or `cog`|
 |CollectionId|string| Identifier of the VEDA collection to be integrated
